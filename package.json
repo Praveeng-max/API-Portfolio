@@ -1,9 +1,10 @@
 {
   "name": "api-portfolio-review",
+  "version": "2026.12.16",
   "private": true,
-  "version": "1.0.0",
-  "description": "Client portfolio review \u2014 API, Driven Asset Management",
+  "description": "Driven Asset Management — API portfolio review prepared for the landlord. Single self-contained HTML file with its figures embedded; no build step.",
   "scripts": {
-    "dev": "npx serve ."
+    "dev": "npx --yes serve .",
+    "build": "echo \"Nothing to build — index.html is self-contained.\""
   }
 }
