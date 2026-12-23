@@ -1,6 +1,6 @@
 {
   "name": "api-portfolio-review",
-  "version": "2026.12.22",
+  "version": "2026.12.23",
   "private": true,
   "description": "Driven Asset Management — API portfolio review prepared for the landlord. Single self-contained HTML file with its figures embedded; no build step.",
   "scripts": {
